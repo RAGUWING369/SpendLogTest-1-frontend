@@ -1,0 +1,40 @@
+# ─── Dependencies ────────────────────────────────────────────────────────────
+node_modules
+.pnp
+.pnp.js
+
+# ─── Build output ────────────────────────────────────────────────────────────
+dist
+dist-ssr
+
+# ─── Environment / secrets ───────────────────────────────────────────────────
+# Real environment files must never be committed.
+# .env.example IS committed — it documents required variables with safe placeholders.
+.env
+.env.local
+.env.*.local
+
+# ─── Test / coverage artefacts ───────────────────────────────────────────────
+coverage
+*.lcov
+
+# ─── Editor directories and files ────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── OS artefacts ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── TypeScript incremental compilation cache ─────────────────────────────────
+*.tsbuildinfo
+
+# ─── Vite cache ──────────────────────────────────────────────────────────────
+.vite
